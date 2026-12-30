@@ -1142,9 +1142,6 @@ span {
 }
 
 .footer-logo-box {
-  background-color: #1878c4;
-  padding: 8px 16px;
-  border-radius: 7px;
   display: inline-flex;
   align-items: center;
   text-decoration: none;
