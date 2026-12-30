@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tutopia – Book Free Counselling</title>
+  <!-- Google Fonts: Outfit for both headings and body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="d-flex align-items-center justify-content-between gap-3">
+        <!-- Brand Logo (Inline SVG placeholder matching Tutopia) -->
+        <a href="#top" class="brand-logo-box" aria-label="Tutopia Home">
+         <img src="./images/logo-new.svg" alt="Tutopia Learning App">
+        </a>
+        <!-- Right Controls -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="#counselling" class="btn btn-cta-yellow">
+            Book free counselling
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Width Continuous Single-Line Progress Bar (Outside Container) -->
+    <div class="full-progress-track" aria-hidden="true">
+      <div class="full-progress-fill" id="progressBarFill"></div>
+    </div>
+  </header>
+
+  <!-- ================= SECTION 1: HERO ================= -->
+  <section class="hero-section" id="top">
+    <!-- Decorative Bridge SVG -->
+    <div class="hero-bridge-bg">
+     <img src="./images/kolkata.png" alt="">
+    </div>
+
+    <div class="container">
+      <div class="row align-items-center gy-4 gx-lg-5">
+        <!-- Left Content -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-duration="750">
+          <span class="session-badge">New Session &middot; Class 7–12</span>
+
+          <h1 class="hero-title">
+            Your child<br />
+            studies hard.<br />
+            <span class="text-highlight">
+              So why aren’t<br />
+              marks<br />
+              moving?
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            You’re not alone. Most parents we meet ask this exact question.
+          </p>
+
+          <a href="#real-reason" class="scroll-anchor scroll-anchor-hero">
+            <span class="circle-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </span>
+            <span>There’s a reason. Here it is</span>
+          </a>
+        </div>
+
+        <!-- Right Photo Placeholder -->
+        <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="120">
+          <div class="hero-photo-card">
+            <!-- Replace this text with an <img> tag whenever your photo is ready -->
+            <span>Photo – parent &amp; child</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 2: THE REAL REASON ================= -->
+  <section class="reason-section" id="real-reason">
+    <div class="container">
+      <div class="row align-items-center gy-5 gx-lg-5">
+        <!-- Left Column -->
+        <div class="col-lg-5" data-aos="fade-right" data-aos-duration="750">
+          <div class="eyebrow-blue">The Real Reason</div>
+          <h2 class="reason-title">
+            Hard work without direction gives average results.
+          </h2>
+
+          <a href="#counselling" class="scroll-anchor scroll-anchor-blue">
+            <span class="circle-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </span>
+            <span>So what actually fixes it?</span>
+          </a>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-lg-6 offset-lg-1" data-aos="fade-left" data-aos-duration="750" data-aos-delay="100">
+          <!-- Point 1 -->
+          <div class="point-card">
+            <span class="point-icon check" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <p class="point-text"><strong>School</strong> completes the syllabus</p>
+          </div>
+
+          <!-- Point 2 -->
+          <div class="point-card">
+            <span class="point-icon check" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <p class="point-text"><strong>Tuition</strong> repeats the chapters</p>
+          </div>
+
+          <!-- Point 3 (Warning) -->
+          <div class="point-card warning-card">
+            <span class="point-icon question" aria-hidden="true">?</span>
+            <p class="point-text"><strong>Nobody</strong> finds the gaps or plans the career</p>
+          </div>
+
+          <!-- Full-width CTA -->
+          <a href="#counselling" class="btn btn-cta-yellow btn-cta-full" id="counselling">
+            Book Free Counselling
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: THE FIX · STEP 1 ================= -->
+<section class="fix-section" id="the-fix">
+  <!-- Decorative Background SVG: Table, Books & Desk Lamp -->
+  <svg
+    class="fix-bg-illustration"
+    viewBox="0 0 640 240"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <!-- Table Surface Line -->
+    <line x1="20" y1="226" x2="620" y2="226" stroke="white" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Left Stack of Books -->
+    <rect x="65" y="196" width="150" height="30" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="80" y1="211" x2="200" y2="211" stroke="white" stroke-width="1.5" stroke-dasharray="6 4" />
+
+    <rect x="85" y="164" width="135" height="32" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="100" y1="180" x2="205" y2="180" stroke="white" stroke-width="1.5" />
+
+    <rect x="55" y="132" width="145" height="32" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="72" y1="148" x2="185" y2="148" stroke="white" stroke-width="1.5" stroke-dasharray="5 5" />
+
+    <rect x="92" y="102" width="118" height="30" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="108" y1="117" x2="194" y2="117" stroke="white" stroke-width="1.5" />
+
+    <!-- Right Stack of Books -->
+    <rect x="360" y="194" width="140" height="32" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="378" y1="210" x2="482" y2="210" stroke="white" stroke-width="1.5" />
+
+    <rect x="378" y="162" width="122" height="32" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="392" y1="178" x2="486" y2="178" stroke="white" stroke-width="1.5" stroke-dasharray="6 4" />
+
+    <rect x="348" y="134" width="136" height="28" rx="5" stroke="white" stroke-width="2.5" />
+    <line x1="364" y1="148" x2="468" y2="148" stroke="white" stroke-width="1.5" />
+
+    <!-- Desk Lamp -->
+    <!-- Base -->
+    <rect x="518" y="214" width="66" height="12" rx="4" stroke="white" stroke-width="2.5" />
+    <!-- Vertical Stand -->
+    <line x1="566" y1="214" x2="566" y2="38" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Top Arm -->
+    <line x1="566" y1="38" x2="528" y2="38" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Lamp Shade -->
+    <path d="M510 38 L546 38 L538 72 L518 72 Z" stroke="white" stroke-width="2.5" stroke-linejoin="round" />
+    <!-- Subtle Light Rays -->
+    <line x1="518" y1="80" x2="508" y2="96" stroke="white" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="528" y1="82" x2="528" y2="100" stroke="white" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="538" y1="80" x2="548" y2="96" stroke="white" stroke-width="1.8" stroke-linecap="round" />
+  </svg>
+
+  <div class="container">
+    <div class="row align-items-center gy-5 gx-lg-5">
+      <!-- Left Column -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-duration="750">
+        <div class="eyebrow-yellow">The Fix &middot; Step 1</div>
+        <h2 class="fix-title">
+          Counselling first.<br />
+          <span class="text-highlight">Then the right plan.</span>
+        </h2>
+        <p class="fix-subtitle">
+          One free session with a Tutopia mentor shows you exactly what your child needs.
+        </p>
+
+        <a href="#why-now" class="scroll-anchor scroll-anchor-hero">
+          <span class="circle-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </span>
+          <span>Why do it now, not later?</span>
+        </a>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="800" data-aos-delay="100">
+        <!-- Video Card (Opens Dummy Video Modal) -->
+        <div
+          class="video-placeholder-card"
+          role="button"
+          tabindex="0"
+          data-bs-toggle="modal"
+          data-bs-target="#counsellingVideoModal"
+          aria-label="Play counselling session video"
+        >
+          <div class="video-play-ring">
+            <div class="video-play-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </div>
+          </div>
+          <span class="video-caption">VIDEO &middot; A real counselling session</span>
+        </div>
+
+        <!-- 2x2 Feature Pills -->
+        <div class="row g-2">
+          <div class="col-6">
+            <div class="fix-pill yellow">Academic level</div>
+          </div>
+          <div class="col-6">
+            <div class="fix-pill white">Weak areas</div>
+          </div>
+          <div class="col-6">
+            <div class="fix-pill white">Stream fit</div>
+          </div>
+          <div class="col-6">
+            <div class="fix-pill yellow">Career plan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DUMMY VIDEO MODAL ================= -->
+<div
+  class="modal fade"
+  id="counsellingVideoModal"
+  tabindex="-1"
+  aria-labelledby="counsellingVideoModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content video-modal-content">
+      <div class="modal-header video-modal-header">
+        <h5 class="modal-title text-white fs-6 fw-bold mb-0" id="counsellingVideoModalLabel">
+          A Real Counselling Session
+        </h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="ratio ratio-16x9 bg-black">
+          <video id="counsellingDummyVideo" controls playsinline>
+            <source
+              src="https://www.w3schools.com/html/mov_bbb.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SECTION 5: ONE COMPLETE PACKAGE ================= -->
+<!-- ================= SECTION 4: WHY NOW ================= -->
+<section class="why-now-section" id="why-now">
+  <div class="container">
+    <div class="row align-items-center gy-5 gx-lg-5">
+      <!-- Left Column -->
+      <div class="col-lg-5" data-aos="fade-right" data-aos-duration="750">
+        <div class="eyebrow-blue">Why Now</div>
+        <h2 class="reason-title">
+          Fix last year’s gaps before new chapters begin.
+        </h2>
+        <p class="why-now-subtitle">
+          Start now, and fixing gaps is easy. Wait, and they get bigger.
+        </p>
+
+        <a href="#after-counselling" class="scroll-anchor scroll-anchor-blue">
+          <span class="circle-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </span>
+          <span>And after counselling?</span>
+        </a>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6 offset-lg-1" data-aos="fade-left" data-aos-duration="750" data-aos-delay="100">
+        <!-- Comparison Grid -->
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="compare-card start-now">
+              <div class="compare-card-title">Start now</div>
+              <ul class="compare-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Old gaps fixed first</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Strong pace from Day 1</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Seat secured</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-sm-6">
+            <div class="compare-card wait-later">
+              <div class="compare-card-title">Wait till exams</div>
+              <ul class="compare-list">
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                  <span>Gaps show in marks</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                  <span>New chapters pile on</span>
+                </li>
+                <li>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                  <span>Seats may be gone</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seats Availability Progress Card -->
+        <div class="seats-card">
+          <div class="seats-header">
+            <span>New-session seats</span>
+            <span class="seats-left">Only [X] left</span>
+          </div>
+          <div class="seats-track">
+            <div class="seats-fill"></div>
+          </div>
+        </div>
+
+        <!-- Full-width CTA -->
+        <a href="#counselling" class="btn btn-cta-yellow btn-cta-full">
+          Book Free Counselling
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 5: ONE COMPLETE PACKAGE ================= -->
+<section class="package-section" id="after-counselling">
+  <!-- Background Education SVG: Graduation Cap, Open Book & Pencil -->
+  <svg
+    class="package-bg-svg"
+    viewBox="0 0 360 220"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <!-- Graduation Cap -->
+    <polygon points="180,20 275,60 180,100 85,60" stroke="#1d5394" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M125 78 V116 C125 130 235 130 235 116 V78" stroke="#1d5394" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="275" y1="60" x2="275" y2="112" stroke="#1d5394" stroke-width="3" stroke-linecap="round" />
+    <circle cx="275" cy="116" r="5" fill="#1d5394" />
+
+    <!-- Open Book -->
+    <path d="M60 155 Q120 135 180 155 Q240 135 300 155 V205 Q240 185 180 205 Q120 185 60 205 Z" stroke="#1d5394" stroke-width="3.5" stroke-linejoin="round" />
+    <line x1="180" y1="155" x2="180" y2="205" stroke="#1d5394" stroke-width="3" />
+    <!-- Book Lines -->
+    <line x1="88" y1="168" x2="152" y2="160" stroke="#1d5394" stroke-width="2" stroke-linecap="round" />
+    <line x1="88" y1="182" x2="152" y2="174" stroke="#1d5394" stroke-width="2" stroke-linecap="round" />
+    <line x1="208" y1="160" x2="272" y2="168" stroke="#1d5394" stroke-width="2" stroke-linecap="round" />
+    <line x1="208" y1="174" x2="272" y2="182" stroke="#1d5394" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Decorative Pencil -->
+    <g transform="translate(295, 70) rotate(35)">
+      <rect x="0" y="0" width="14" height="58" rx="2" stroke="#1d5394" stroke-width="2.5" />
+      <polygon points="0,58 14,58 7,72" stroke="#1d5394" stroke-width="2.5" stroke-linejoin="round" />
+      <line x1="0" y1="10" x2="14" y2="10" stroke="#1d5394" stroke-width="2" />
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="row align-items-center gy-5 gx-lg-5">
+      <!-- Left Column -->
+      <div class="col-lg-5" data-aos="fade-right" data-aos-duration="750">
+        <div class="eyebrow-blue">Everything in One Place</div>
+        <h2 class="reason-title">
+          One complete package.
+        </h2>
+        <p class="package-subtitle">
+          Tutopia School &amp; Career Guidance — no more running between five tuitions.
+        </p>
+
+        <a href="#teachers" class="scroll-anchor scroll-anchor-blue">
+          <span class="circle-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </span>
+          <span>Who will teach my child?</span>
+        </a>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6 offset-lg-1" data-aos="fade-left" data-aos-duration="750" data-aos-delay="100">
+        <div class="row g-3">
+          <!-- Academics Card -->
+          <div class="col-sm-6">
+            <div class="package-card academics">
+              <h3 class="package-card-title">Academics</h3>
+              <p class="package-card-text">
+                Animated Videos &middot; Live Classes &middot; Daily Practice Test &middot; Monthly Mock Test
+              </p>
+            </div>
+          </div>
+
+          <!-- Career Card -->
+          <div class="col-sm-6">
+            <div class="package-card career">
+              <h3 class="package-card-title">Career</h3>
+              <p class="package-card-text">
+                JEE/NEET Foundation &middot; Govt. Exam &middot; Animation &middot; AI &amp; Other Skills
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 6: YOUR CHILD'S TEACHERS ================= -->
+<section class="teachers-section" id="teachers">
+  <!-- Background Education / Teacher SVG: Blackboard, Pointer, Open Book & Cap -->
+  <svg
+    class="teachers-bg-svg"
+    viewBox="0 0 420 260"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <!-- Classroom Board Frame -->
+    <rect x="70" y="36" width="290" height="165" rx="10" stroke="white" stroke-width="3.5" />
+    <rect x="84" y="50" width="262" height="137" rx="5" stroke="white" stroke-width="1.8" stroke-dasharray="6 4" />
+    <!-- Board Stand / Tray -->
+    <line x1="55" y1="201" x2="375" y2="201" stroke="white" stroke-width="4" stroke-linecap="round" />
+    <line x1="120" y1="201" x2="95" y2="255" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="310" y1="201" x2="335" y2="255" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Growth Chart Inside Board -->
+    <polyline points="118,158 158,132 198,144 248,96 292,82" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="274,80 292,82 286,100" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="118" y1="166" x2="305" y2="166" stroke="white" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Subtle Math / Writing Lines -->
+    <line x1="118" y1="86" x2="188" y2="86" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="118" y1="102" x2="164" y2="102" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Teacher Pointer / Stick -->
+    <line x1="35" y1="230" x2="132" y2="132" stroke="white" stroke-width="3" stroke-linecap="round" />
+    <circle cx="132" cy="132" r="4" fill="white" />
+
+    <!-- Small Graduation Cap (Top Right) -->
+    <g transform="translate(328, 12) rotate(12)">
+      <polygon points="34,0 68,14 34,28 0,14" stroke="white" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M16 21 V33 C16 39 52 39 52 33 V21" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  </svg>
+
+  <div class="container">
+    <!-- Section Header -->
+    <div class="row mb-4" data-aos="fade-up" data-aos-duration="700">
+      <div class="col-lg-8">
+        <div class="eyebrow-yellow">Your Child’s Teachers</div>
+        <h2 class="teachers-title">
+          Experts who speak<br />
+          <span class="text-highlight">their language.</span>
+        </h2>
+        <p class="teachers-subtitle">About 20 subject specialists.</p>
+      </div>
+    </div>
+
+    <!-- Teachers Grid (4 Columns on Desktop, 2 on Tablet, 1 on Mobile) -->
+    <div class="row g-3 g-lg-4 mb-5">
+      <!-- Teacher 1 -->
+      <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-duration="700" data-aos-delay="50">
+        <div class="teacher-card">
+          <img src="images/susmita.png" alt="Suchandra Pal" />
+          <div class="teacher-overlay">
+            <h3 class="teacher-name">Suchandra Pal</h3>
+            <p class="teacher-qual">M.Sc., B.Ed &amp; Ph.D Scholar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 2 -->
+      <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-duration="700" data-aos-delay="120">
+        <div class="teacher-card">
+          <img src="images/himadri.png" alt="Shymal Das" />
+          <div class="teacher-overlay">
+            <h3 class="teacher-name">Shymal Das</h3>
+            <p class="teacher-qual">B.Tech</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 3 -->
+      <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-duration="700" data-aos-delay="190">
+        <div class="teacher-card">
+          <img src="images/poulomi.png" alt="Poulomi Das" />
+          <div class="teacher-overlay">
+            <h3 class="teacher-name">Poulomi Das</h3>
+            <p class="teacher-qual">M.A., B.Ed</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teacher 4 -->
+      <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-duration="700" data-aos-delay="260">
+        <div class="teacher-card">
+          <img src="images/debajyoti.png" alt="Susmita Chakraborty" />
+          <div class="teacher-overlay">
+            <h3 class="teacher-name">Susmita Chakraborty</h3>
+            <p class="teacher-qual">M.Sc., B.Ed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom CTA & Scroll Anchor -->
+    <div class="d-flex flex-column align-items-start gap-3" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+      <a href="#counselling" class="btn btn-cta-yellow btn-cta-teachers">
+        Book Free Counselling
+      </a>
+
+      <a href="#results" class="scroll-anchor scroll-anchor-hero">
+        <span class="circle-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </span>
+        <span>Does it really work?</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 7: REAL FAMILIES ================= -->
+<section class="testimonials-section" id="results">
+  <!-- Subtle Stadium & Floodlights Background SVG -->
+  <!-- Subtle Testimonial & Education Background SVG: Quote Bubble, Stars & Open Book -->
+<svg
+  class="testimonials-bg-svg"
+  viewBox="0 0 420 240"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+>
+  <!-- Large Speech Bubble (Testimonial) -->
+  <path
+    d="M80 48 H310 C328 48 342 62 342 80 V142 C342 160 328 174 310 174 H178 L130 212 V174 H80 C62 174 48 160 48 142 V80 C48 62 62 48 80 48 Z"
+    stroke="#1d5394"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Opening Quote Marks Inside Bubble -->
+  <path
+    d="M104 92 C104 78 114 70 126 70 V82 C119 82 116 86 116 92 H128 V116 H104 V92 Z M142 92 C142 78 152 70 164 70 V82 C157 82 154 86 154 92 H166 V116 H142 V92 Z"
+    stroke="#1d5394"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Review Text Lines Inside Bubble -->
+  <line x1="186" y1="88" x2="306" y2="88" stroke="#1d5394" stroke-width="2.8" stroke-linecap="round" />
+  <line x1="186" y1="108" x2="282" y2="108" stroke="#1d5394" stroke-width="2.8" stroke-linecap="round" />
+
+  <!-- 5-Star Rating Row -->
+  <g transform="translate(104, 134)" stroke="#1d5394" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="10,0 13,7 20,7 14,12 16,19 10,15 4,19 6,12 0,7 7,7" />
+    <polygon points="40,0 43,7 50,7 44,12 46,19 40,15 34,19 36,12 30,7 37,7" />
+    <polygon points="70,0 73,7 80,7 74,12 76,19 70,15 64,19 66,12 60,7 67,7" />
+    <polygon points="100,0 103,7 110,7 104,12 106,19 100,15 94,19 96,12 90,7 97,7" />
+    <polygon points="130,0 133,7 140,7 134,12 136,19 130,15 124,19 126,12 120,7 127,7" />
+  </g>
+
+  <!-- Floating Graduation Cap (Top Right) -->
+  <g transform="translate(322, 12) rotate(12)">
+    <polygon points="38,0 76,16 38,32 0,16" stroke="#1d5394" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M18 24 V38 C18 45 58 45 58 38 V24" stroke="#1d5394" stroke-width="2.8" stroke-linecap="round" />
+    <line x1="76" y1="16" x2="76" y2="38" stroke="#1d5394" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="76" cy="40" r="3" fill="#1d5394" />
+  </g>
+
+  <!-- Small Open Book (Bottom Right) -->
+  <g transform="translate(278, 178)">
+    <path d="M0 14 Q30 2 60 14 Q90 2 120 14 V48 Q90 36 60 48 Q30 36 0 48 Z" stroke="#1d5394" stroke-width="2.5" stroke-linejoin="round" fill="#ffffff" />
+    <line x1="60" y1="14" x2="60" y2="48" stroke="#1d5394" stroke-width="2.2" />
+  </g>
+</svg>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="row mb-4" data-aos="fade-up" data-aos-duration="700">
+      <div class="col-lg-8">
+        <div class="eyebrow-blue">Real Families</div>
+        <h2 class="reason-title mb-0">
+          Hear it from<br />
+          parents like you.
+        </h2>
+      </div>
+    </div>
+
+    <!-- 3 Video Cards Grid -->
+    <div class="row g-4 mb-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4" data-aos="fade-up" data-aos-duration="700" data-aos-delay="50">
+        <div class="testimonial-card">
+          <div
+            class="testimonial-video-box js-video-trigger"
+            role="button"
+            tabindex="0"
+            data-bs-toggle="modal"
+            data-bs-target="#counsellingVideoModal"
+            data-video-title="Aliviya Barman’s family"
+            data-video-src="https://www.w3schools.com/html/mov_bbb.mp4"
+            aria-label="Play video from Aliviya Barman's family"
+          >
+            <div class="video-play-ring">
+              <div class="video-play-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+            </div>
+            <span class="video-caption">VIDEO &middot; Parent</span>
+          </div>
+          <h3 class="testimonial-meta-name">Aliviya Barman’s family</h3>
+          <p class="testimonial-meta-sub">Class 9 &middot; Cooch Behar</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4" data-aos="fade-up" data-aos-duration="700" data-aos-delay="120">
+        <div class="testimonial-card">
+          <div
+            class="testimonial-video-box js-video-trigger"
+            role="button"
+            tabindex="0"
+            data-bs-toggle="modal"
+            data-bs-target="#counsellingVideoModal"
+            data-video-title="Suvam Tripathy"
+            data-video-src="https://www.w3schools.com/html/mov_bbb.mp4"
+            aria-label="Play video from Suvam Tripathy"
+          >
+            <div class="video-play-ring">
+              <div class="video-play-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+            </div>
+            <span class="video-caption">VIDEO &middot; Student</span>
+          </div>
+          <h3 class="testimonial-meta-name">Suvam Tripathy</h3>
+          <p class="testimonial-meta-sub">Class 9 &middot; South 24 Parganas</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4" data-aos="fade-up" data-aos-duration="700" data-aos-delay="190">
+        <div class="testimonial-card">
+          <div
+            class="testimonial-video-box js-video-trigger"
+            role="button"
+            tabindex="0"
+            data-bs-toggle="modal"
+            data-bs-target="#counsellingVideoModal"
+            data-video-title="Sumanta Kisku"
+            data-video-src="https://www.w3schools.com/html/mov_bbb.mp4"
+            aria-label="Play video from Sumanta Kisku"
+          >
+            <div class="video-play-ring">
+              <div class="video-play-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+            </div>
+            <span class="video-caption">VIDEO &middot; Student</span>
+          </div>
+          <h3 class="testimonial-meta-name">Sumanta Kisku</h3>
+          <p class="testimonial-meta-sub">Class 10 &middot; Purulia</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Anchor -->
+    <div data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+      <a href="#counselling" class="scroll-anchor scroll-anchor-blue">
+        <span class="circle-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </span>
+        <span>Ready? Book your free counselling</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 8: BOOK YOUR FREE COUNSELLING ================= -->
+<section class="counselling-section" id="counselling">
+  <div class="container">
+    <div class="row align-items-center gy-5 gx-lg-5">
+      <!-- Left Heading -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-duration="750">
+        <div class="eyebrow-blue">Last Step</div>
+        <h2 class="reason-title mb-0">
+          Book your free<br />
+          counselling.
+        </h2>
+      </div>
+
+      <!-- Right Form Card -->
+      <div class="col-lg-5 offset-lg-1" data-aos="fade-left" data-aos-duration="750" data-aos-delay="100">
+        <div class="counselling-card">
+          <form class="counselling-form" id="counsellingForm">
+            <div class="mb-3">
+              <label for="parentName" class="form-label">Parent’s name *</label>
+              <input
+                type="text"
+                class="form-control"
+                id="parentName"
+                placeholder="Your name"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="phoneNumber" class="form-label">Phone number *</label>
+              <input
+                type="tel"
+                class="form-control"
+                id="phoneNumber"
+                placeholder="10–digit mobile"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+              />
+            </div>
+
+            <div class="mb-4">
+              <label for="studentBoard" class="form-label">Board *</label>
+              <select class="form-select" id="studentBoard" required>
+                <option value="" selected disabled>Select board</option>
+                <option value="WBBSE">WBBSE (West Bengal Board)</option>
+                <option value="WBCHSE">WBCHSE (Higher Secondary)</option>
+                <option value="CBSE">CBSE</option>
+                <option value="ICSE">ICSE / ISC</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-cta-yellow btn-cta-full">
+              Book Free Counselling
+            </button>
+
+            <p class="form-helper-note">
+              Free &middot; No obligation &middot; A mentor calls you
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER SECTION ================= -->
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="row gy-4 gx-lg-5 align-items-start">
+      <!-- Left Column: Logo & Our App -->
+      <div class="col-12 col-md-5 col-lg-4" data-aos="fade-up" data-aos-duration="700">
+        <a href="#top" class="footer-logo-box" aria-label="Tutopia Home">
+          <svg width="118" height="25" viewBox="0 0 118 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="19" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="19" letter-spacing="0.5">TUT</text>
+            <circle cx="46" cy="12" r="7.5" fill="#F4D35E" />
+            <circle cx="46" cy="12" r="3.2" fill="#1878C4" />
+            <text x="57" y="19" fill="#FFFFFF" font-family="Outfit, sans-serif" font-weight="900" font-size="19" letter-spacing="0.5">PIA</text>
+          </svg>
+        </a>
+
+        <h3 class="footer-heading">Our App</h3>
+        <div class="store-badges">
+          <!-- Google Play -->
+          <a href="#google-play" class="store-badge" aria-label="Get it on Google Play">
+            <svg width="22" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M2.6 1.8L13.9 12L2.6 22.2C2.2 21.8 2 21.2 2 20.5V3.5C2 2.8 2.2 2.2 2.6 1.8Z" fill="#32BBFF" />
+              <path d="M17.6 8.6L13.9 12L17.6 15.4L21.8 13.1C22.6 12.6 22.6 11.4 21.8 10.9L17.6 8.6Z" fill="#FFBC00" />
+              <path d="M2.6 1.8L17.6 8.6L13.9 12L2.6 1.8Z" fill="#3BCCFF" />
+              <path d="M2.6 22.2L13.9 12L17.6 15.4L2.6 22.2Z" fill="#FF3A44" />
+            </svg>
+            <span>
+              <span class="store-badge-sub">Get it on</span>
+              <span class="store-badge-main">Google Play</span>
+            </span>
+          </a>
+
+          <!-- App Store -->
+          <a href="#app-store" class="store-badge" aria-label="Download on the App Store">
+            <svg width="20" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.7 12.5c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2.1-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.3 2.5 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.2 3.2-2.5 1-1.5 1.4-2.9 1.4-3 0-.1-2.7-1-2.7-3.4zM15.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3 1.6-.6.7-1.2 1.9-1.1 3.1 1.2.1 2.3-.5 3-1.4z" />
+            </svg>
+            <span>
+              <span class="store-badge-sub">Download on the</span>
+              <span class="store-badge-main">App Store</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Contact Us & Socials -->
+      <div class="col-12 col-md-7 col-lg-8" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
+        <h3 class="footer-heading">Contact Us</h3>
+        <ul class="footer-contact-list">
+          <li>
+            Email: <a href="mailto:tutopialearningapp.com">tutopialearningapp.com</a>
+          </li>
+          <li>
+            Call: <a href="tel:+917449321000">+91 7449321000</a>
+          </li>
+          <li>
+            Address: 113/A, Matheswartala Road, Tangra, Kolkata, West Bengal Pin–700046
+          </li>
+        </ul>
+
+        <div class="footer-socials">
+          <!-- Facebook -->
+          <a href="#facebook" class="footer-social-btn" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V22h3.2z" />
+            </svg>
+          </a>
+
+          <!-- X (Twitter) -->
+          <a href="#x" class="footer-social-btn" aria-label="X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.2 2h3.3l-7.2 8.2L22.8 22h-6.6l-5.2-6.8L5 22H1.7l7.7-8.8L1.2 2h6.8l4.7 6.2L18.2 2zm-1.2 18h1.8L7 3.9H5.1L17 20z" />
+            </svg>
+          </a>
+
+          <!-- Instagram -->
+          <a href="#instagram" class="footer-social-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="#linkedin" class="footer-social-btn" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.9 8.5H3.6V20h3.3V8.5zM5.2 4C4.1 4 3.3 4.8 3.3 5.9c0 1 .8 1.9 1.9 1.9 1.1 0 1.9-.9 1.9-1.9C7.1 4.8 6.3 4 5.2 4zM20.4 13.2c0-3.2-1.7-5-4.3-5-1.8 0-2.8 1-3.2 1.8V8.5H9.7V20h3.2v-6.1c0-1.6.3-3.1 2.3-3.1 2 0 2 1.8 2 3.2V20h3.2v-6.8z" />
+            </svg>
+          </a>
+
+          <!-- YouTube -->
+          <a href="#youtube" class="footer-social-btn" aria-label="YouTube">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.8 2.8 0 0 0-2 2A29.4 29.4 0 0 0 2 12a29.4 29.4 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.8 2.8 0 0 0 2-2A29.4 29.4 0 0 0 22 12a29.4 29.4 0 0 0-.4-4.8zM10 15.1V8.9l5.3 3.1-5.3 3.1z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026. tutopialearningapp.com. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="#privacy-policy">Privacy Policy</a>
+        <span>|</span>
+        <a href="#terms">T&amp;C</a>
+        <span>|</span>
+        <a href="#refund-policy">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize AOS scroll animations
+    AOS.init({
+      once: true,
+      offset: 60,
+      easing: "ease-out-cubic"
+    });
+
+    // Header shadow & Full-width continuous scroll progress bar
+    const siteHeader = document.getElementById("siteHeader");
+    const progressBarFill = document.getElementById("progressBarFill");
+    const stepIndicator = document.getElementById("stepIndicator");
+
+    function updateScrollUI() {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+      if (scrollTop > 20) {
+        siteHeader.classList.add("scrolled");
+      } else {
+        siteHeader.classList.remove("scrolled");
+      }
+
+      if (docHeight > 0) {
+        const scrollPercent = (scrollTop / docHeight) * 100;
+        const clamped = Math.max(12.5, Math.min(100, scrollPercent));
+        progressBarFill.style.width = clamped + "%";
+
+        const stepNum = Math.min(8, Math.max(1, Math.ceil((scrollPercent / 100) * 8) || 1));
+        stepIndicator.innerHTML =
+          stepNum === 1 ? "1 / 8 &middot; Start" : `${stepNum} / 8 &middot; Progress`;
+      }
+    }
+
+    window.addEventListener("scroll", updateScrollUI, { passive: true });
+    updateScrollUI();
+  </script>
+</body>
+</html>
